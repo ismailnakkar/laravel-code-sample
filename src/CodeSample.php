@@ -19,7 +19,7 @@ final readonly class CodeSample
     /** A private-use character that leads each swapped one, doubled where the code holds it already. */
     private const string LEAD = "\u{E000}";
 
-    /** The first private-use character after LEAD, the code point the first swapped character takes. */
+    /** After LEAD, so no swap matches the doubled LEAD. */
     private const int FIRST_SWAP = 0xE001;
 
     private function __construct(
